@@ -32,13 +32,14 @@ Load, Medium Load, Maximum Load).
            * "Lagging Power Factor=H2/100"
            * "Leading Power Factor=I2/100"
 ### 4. Classification 
-    4.1 Classification on the basis of ' Usage of kWh'
+    4.1 Classification on the Basis of "Usage of kWh".
       - Insert a column named Conumption intensity
       - Formula:-
         "=IFS(C2<15,"low",C2<50,"Medium",C2>=50,"High")"
-       
-=IFS(J2<21600,"Night",J2<43200,"Morning",J2<64800,"Afternoon",J2>=64800,"Evening")
-| NSM Range|	Category
+     4.2 Classification on the Basis of "NSM Range".
+      - Formula :-
+          " =IFS(J2<21600,"Night",J2<43200,"Morning",J2<64800,"Afternoon",J2>=64800,"Evening")"
+---:| NSM Range|	Category
 | 0 -21599	|Night
 |21600 - 43199|	Morning
 |43200-64799	|Afternoon
@@ -53,9 +54,4 @@ Load, Medium Load, Maximum Load).
 
 
 
-
-### Aggregate into Daily, Monthly & Annual Views 
-Created 3 Pivot Table for Aggregate into Daily, Monthly & Annual Views,Insert > PivotTable.
-
-Monthly sum of usage kWh
 
