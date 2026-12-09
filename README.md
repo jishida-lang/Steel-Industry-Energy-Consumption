@@ -15,8 +15,7 @@ UCI Machine Learning Repository: UCI Repository
 - ##### Microsoft Excel – Data cleaning,preprocessing, transformation, and Excel features are used.
 - ##### Power BI –  Visualizations, insights, DAX calculations, interactive and design of the report/dashboard.
 ## II.Data Preprocessing Using Microsoft Excel
-Data preprocessing in Excel involves cleaning, transforming, and structuring raw spreadsheet data before analysis or modeling.preprocessing it in Excel focuses mainly on Check for Duplicates and Missing Values,Fix the date Column & Split Time Perspectives,Clean Up Column Headers & Labels,Remove Underscores in Load_Type,Verify Power Factor Units ,Aggregate into Daily, Monthly & Annual Views,use a PivotTable.
-Data preprocessing in Excel involves:-
+Data preprocessing in Excel involves cleaning, transforming, and structuring raw spreadsheet data before analysis or modeling.preprocessing it in Excel focuses mainly on Check for Duplicates and Missing Values,Fix the date Column & Split Time Perspectives,Clean Up Column Headers & Labels,Remove Underscores in Load_Type,Verify Power Factor Units.
 ### 1.Duplicate Removal
 - Data,Remove duplicates,Zero missing values or Duplicates
 ### 2. Fix the "Date" Column & Split Time Perspectives
@@ -29,6 +28,32 @@ Data preprocessing in Excel involves:-
 Medium_Load, Maximum_Load), Find and replace _ with a space (Light 
 Load, Medium Load, Maximum Load).
 - Verify Power Factor Units: Lagging_Current_Power_Factor and Leading_Current_Power_Factor are stored as whole numbers out of 100, divide the column by 100 first before applying percentage formatting.
+- Formula :-
+           * "Lagging Power Factor=H2/100"
+           * "Leading Power Factor=I2/100"
+### 4. Classification 
+    4.1 Classification on the basis of ' Usage of kWh'
+      - Insert a column named Conumption intensity
+      - Formula:-
+        "=IFS(C2<15,"low",C2<50,"Medium",C2>=50,"High")"
+       
+=IFS(J2<21600,"Night",J2<43200,"Morning",J2<64800,"Afternoon",J2>=64800,"Evening")
+| NSM Range|	Category
+| 0 -21599	|Night
+|21600 - 43199|	Morning
+|43200-64799	|Afternoon
+|64800-86399|	Evening
+
+
+
+
+
+
+
+
+
+
+
 ### Aggregate into Daily, Monthly & Annual Views 
 Created 3 Pivot Table for Aggregate into Daily, Monthly & Annual Views,Insert > PivotTable.
 
