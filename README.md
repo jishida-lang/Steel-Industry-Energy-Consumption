@@ -39,7 +39,7 @@ Load, Medium Load, Maximum Load).
      4.2 Classification on the Basis of "NSM Range".
       - Formula :-
           " =IFS(J2<21600,"Night",J2<43200,"Morning",J2<64800,"Afternoon",J2>=64800,"Evening")"
----:| NSM Range|	Category
+          | NSM Range|	Category
 | 0 -21599	|Night
 |21600 - 43199|	Morning
 |43200-64799	|Afternoon
