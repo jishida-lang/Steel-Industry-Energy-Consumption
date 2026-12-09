@@ -1,16 +1,36 @@
 # Steel-Industry-Energy-Consumption
-## 1.Dataset selection
+## I.Dataset selection
 ### Project Domains:
 Steel Industry Energy Consumption
 ### Dataset Description 
 The project provide information about energy consumption of the steel industry.It produces several types of coils, steel plates, and iron plates. Primarily used for regression tasks to predict industrial energy consumption. 
 Variables Included:
-Energy & Power: Industry energy consumption (Usage_kWh), lagging/leading current reactive power (kVarh), and lagging/leading current power factors (%).
-Emissions & Time: CO2 emissions (ppm), number of seconds from midnight (NSM), day of the week, and week status (weekday vs. weekend).
-Target / Load Classes: Categorized into Light Load, Medium Load, and Maximum Load.
+- Energy & Power: Industry energy consumption (Usage_kWh), lagging/leading current reactive power (kVarh), and lagging/leading current power factors (%).
+- Emissions & Time: CO2 emissions (ppm), number of seconds from midnight (NSM), day of the week, and week status (weekday vs. weekend).
+- Target / Load Classes: Categorized into Light Load, Medium Load, and Maximum Load.
 
 ### Dataset Source
 UCI Machine Learning Repository: UCI Repository
 ### Project Tools
 - ##### Microsoft Excel – Data cleaning,preprocessing, transformation, and Excel features are used.
 - ##### Power BI –  Visualizations, insights, DAX calculations, interactive and design of the report/dashboard.
+## II.Data Preprocessing Using Microsoft Excel
+Data preprocessing in Excel involves cleaning, transforming, and structuring raw spreadsheet data before analysis or modeling.preprocessing it in Excel focuses mainly on Check for Duplicates and Missing Values,Fix the date Column & Split Time Perspectives,Clean Up Column Headers & Labels,Remove Underscores in Load_Type,Verify Power Factor Units ,Aggregate into Daily, Monthly & Annual Views,use a PivotTable.
+Data preprocessing in Excel involves:-
+### 1.Duplicate Removal
+- Data,Remove duplicates,Zero missing values or Duplicates
+### 2. Fix the "Date" Column & Split Time Perspectives
+- Convert Text to Real Excel Dates : select the date column, go to Data,Text to Columns,Next,select Date: DMY, and click Finish.
+- created seperate column named " Hour of day".
+### 3.Clean Up Column Headers & Labels 
+- The raw CSV uses awkward punctuation and inconsistent underscores.
+- Rename Headers:"Lagging_Current_ReactivePower_kVarh"→ Lagging_Reactive_Power_kVarh"Leading_Current_Reactive_Power_kVarh → Leading_Reactive_Power_kVarh "," CO2(tCO2) → CO2_tCO2".
+- Remove Underscores in Load_Type: Select the Load_Type column (Light_Load, 
+Medium_Load, Maximum_Load), Find and replace _ with a space (Light 
+Load, Medium Load, Maximum Load).
+- Verify Power Factor Units: Lagging_Current_Power_Factor and Leading_Current_Power_Factor are stored as whole numbers out of 100, divide the column by 100 first before applying percentage formatting.
+### Aggregate into Daily, Monthly & Annual Views 
+Created 3 Pivot Table for Aggregate into Daily, Monthly & Annual Views,Insert > PivotTable.
+
+Monthly sum of usage kWh
+
