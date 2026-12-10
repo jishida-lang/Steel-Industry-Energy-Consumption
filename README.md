@@ -20,34 +20,35 @@ Data preprocessing in Excel involves cleaning, transforming, and structuring raw
 - Data,Remove duplicates,Zero missing values or Duplicates
 ### 2. Fix the "Date" Column & Split Time Perspectives
 - Convert Text to Real Excel Dates : select the date column, go to Data,Text to Columns,Next,select Date: DMY, and click Finish.
-- created seperate column named " Hour of day".
+- Created seperate column named " Hour of day".
 ### 3.Clean Up Column Headers & Labels 
 - The raw CSV uses awkward punctuation and inconsistent underscores.
-- Rename Headers:"Lagging_Current_ReactivePower_kVarh"→ Lagging_Reactive_Power_kVarh"Leading_Current_Reactive_Power_kVarh → Leading_Reactive_Power_kVarh "," CO2(tCO2) → CO2_tCO2".
+- Rename Headers:Lagging_Current_ReactivePower_kVarh → Lagging_Reactive_Power_kVarh,Leading_Current_Reactive_Power_kVarh → Leading_Reactive_Power_kVarh ,CO2(tCO2) → CO2 emissions,Lagging Current Power Factor → Lagging Power Factor,Leading Current Power Factor → Leading Power Factor.
 - Remove Underscores in Load_Type: Select the Load_Type column (Light_Load, 
 Medium_Load, Maximum_Load), Find and replace _ with a space (Light 
 Load, Medium Load, Maximum Load).
 - Verify Power Factor Units: Lagging_Current_Power_Factor and Leading_Current_Power_Factor are stored as whole numbers out of 100, divide the column by 100 first before applying percentage formatting.
 - Formula :-
-           1."Lagging Power Factor=H2/100"
-           2."Leading Power Factor=I2/100"
+           1.`Lagging Power Factor=H2/100`
+           2.`Leading Power Factor=I2/100`
 ### 4. Classifications
-4.1 Table 1
+Table 1
   
 ![kWh Classification](images/kWh%20classification.png)
 
  - Classification on the Basis of "Usage of kWh".
       * Insert a column named Conumption intensity	
       * Formula:-	
-        "=IFS(C2<15,"low",C2<50,"Medium",C2>=50,"High")"	
-4.2 Table 2
+        `=IFS(C2<15,"low",C2<50,"Medium",C2>=50,"High")`	
+
+Table 2
 
 ![NSM Classification](images/NSM%20classification.png)
 
 - Classification on the Basis of "NSM Range".	
     * Insert a column named "Time of Day".	
     * Formula :-	
-     "=IFS(J2<21600,"Night",J2<43200,"Morning",J2<64800,"Afternoon",J2>=64800,"Evening")"
+      `=IFS(J2<21600,"Night",J2<43200,"Morning",J2<64800,"Afternoon",J2>=64800,"Evening")`
 
 
 
