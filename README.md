@@ -29,9 +29,25 @@ Medium_Load, Maximum_Load), Find and replace _ with a space (Light
 Load, Medium Load, Maximum Load).
 - Verify Power Factor Units: Lagging_Current_Power_Factor and Leading_Current_Power_Factor are stored as whole numbers out of 100, divide the column by 100 first before applying percentage formatting.
 - Formula :-
-           * "Lagging Power Factor=H2/100"
-           * "Leading Power Factor=I2/100"
+           1."Lagging Power Factor=H2/100"
+           2."Leading Power Factor=I2/100"
+### 4. Classifications
+4.1 Table 1
+  
+![kWh Classification](images/kWh%20classification.png)
 
+ - Classification on the Basis of "Usage of kWh".
+      * Insert a column named Conumption intensity	
+      * Formula:-	
+        "=IFS(C2<15,"low",C2<50,"Medium",C2>=50,"High")"	
+4.2 Table 2
+
+![NSM Classification](images/NSM%20classification.png)
+
+- Classification on the Basis of "NSM Range".	
+    * Insert a column named "Time of Day".	
+    * Formula :-	
+     "=IFS(J2<21600,"Night",J2<43200,"Morning",J2<64800,"Afternoon",J2>=64800,"Evening")"
 
 
 
