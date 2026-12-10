@@ -37,7 +37,10 @@ Load, Medium Load, Maximum Load).
       - Formula:-
         "=IFS(C2<15,"low",C2<50,"Medium",C2>=50,"High")"
      4.2 Classification on the Basis of "NSM Range".
-     /[image](images/kWh classification.png)
+
+
+  - Formula :-
+      " =IFS(J2<21600,"Night",J2<43200,"Morning",J2<64800,"Afternoon",J2>=64800,"Evening")"
       - Formula :-
           " =IFS(J2<21600,"Night",J2<43200,"Morning",J2<64800,"Afternoon",J2>=64800,"Evening")"
           
