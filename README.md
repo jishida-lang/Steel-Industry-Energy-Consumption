@@ -31,22 +31,6 @@ Load, Medium Load, Maximum Load).
 - Formula :-
            * "Lagging Power Factor=H2/100"
            * "Leading Power Factor=I2/100"
-### 4. Classification 
-    4.1 Classification on the Basis of "Usage of kWh".
-      - Insert a column named Conumption intensity
-      - Formula:-
-        "=IFS(C2<15,"low",C2<50,"Medium",C2>=50,"High")"
-     4.2 Classification on the Basis of "NSM Range".
-
-
-  - Formula :-
-      " =IFS(J2<21600,"Night",J2<43200,"Morning",J2<64800,"Afternoon",J2>=64800,"Evening")"
-      - Formula :-
-          " =IFS(J2<21600,"Night",J2<43200,"Morning",J2<64800,"Afternoon",J2>=64800,"Evening")"
-          
-## classification Table
-!images/kWh classification.png
-
 
 
 
