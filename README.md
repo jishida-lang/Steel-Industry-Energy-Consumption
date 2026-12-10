@@ -34,7 +34,7 @@ Load, Medium Load, Maximum Load).
 ### 4. Classifications
 Table 1
   
-![kWh Classification](images/kWh%20classification.png)
+###### ![kWh Classification](images/kWh%20classification.png)
 
  - Classification on the Basis of "Usage of kWh".
       * Insert a column named Conumption intensity	
@@ -43,7 +43,7 @@ Table 1
 
 Table 2
 
-![NSM Classification](images/NSM%20classification.png)
+###### ![NSM Classification](images/NSM%20classification.png)
 
 - Classification on the Basis of "NSM Range".	
     * Insert a column named "Time of Day".	
