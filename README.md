@@ -44,8 +44,8 @@ Load, Medium Load, Maximum Load).
       - Formula :-
           " =IFS(J2<21600,"Night",J2<43200,"Morning",J2<64800,"Afternoon",J2>=64800,"Evening")"
           
-
-
+## classification Table
+!images/kWh classification.png
 
 
 
