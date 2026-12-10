@@ -52,8 +52,8 @@ Table 2
 ### 5. Data Filtering and Sorting
 - Useful Sorting Options:
   * Chronological Order: Click the date arrow → Sort Oldest to Newest to ensure time-series rows are in sequence.
-  * Peak Energy Usage: Click Usage_kWh → Sort Largest to Smallest to quickly inspect the highest consumption    spikes.
-  - Select the dataset Data → Filter to enable column filters.
+  * Peak Energy Usage: Click Usage_kWh → Sort Largest to Smallest to quickly inspect the highest consumption spikes.
+- Useful filtering Options:
     * By Load Type: Click Load_Type and uncheck everything except Maximum Load (or Light Load / Medium Load) to isolate specific operational phases.
     * Weekdays vs. Weekends: Click WeekStatus and filter for Weekday (1) or Weekend (0), or use Day_of_week to isolate specific days.
     * High Emissions / Consumption: Click Usage_kWh or CO2(tCO2) → Number Filters → Greater Than... to focus on threshold breaches.
