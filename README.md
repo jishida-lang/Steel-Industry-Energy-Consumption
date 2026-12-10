@@ -58,7 +58,7 @@ Table 2
     * Weekdays vs. Weekends: Click WeekStatus and filter for Weekday (1) or Weekend (0), or use Day_of_week to isolate specific days.
     * High Emissions / Consumption: Click Usage_kWh or CO2(tCO2) → Number Filters → Greater Than... to focus on threshold breaches.
 ### 6. Conclusion 
-         The Steel Industry Energy Consumption dataset (35040 records and 11 variables) was cleaned and prepared in Microsoft Excel for analysis. After checking for missing values, duplicate entries, and inconsistent formatting, the dataset was verified to be complete and reliable with zero missing data.After preprocessing, the dataset is now complete with 35040 records and 14 vareables.The cleaned dataset is now well-structured and ready for summarization, trend analysis, and visualization.
+The Steel Industry Energy Consumption dataset (35040 records and 11 variables) was cleaned and prepared in Microsoft Excel for analysis. After checking for missing values, duplicate entries, and inconsistent formatting, the dataset was verified to be complete and reliable with zero missing data.After preprocessing, the dataset is now complete with 35040 records and 14 variables.The cleaned dataset is now well-structured and ready for summarization, trend analysis, and visualisation.
 
 
 
