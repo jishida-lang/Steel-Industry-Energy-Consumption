@@ -165,7 +165,21 @@ Purpose:Examine reactive power balance(Lagging vs.Leading),power factor behaviou
    * X-axis - Hours of Day
    * Column y-axis - Average Leading Reactive Power kVarh, Average Leading Reactive Power kVarh
    * Line y-axis - Average of Lagging Power Factor
-  2.
-    
-    - Navigator Creation
+  2.Ribbon Chart
+   * Name - Load Mix
+   * X-axis - Load Type
+   * Y-axis - Count of time day
+  3.Scatter chart
+   * Name - Emission Intensity
+   * Values - Hours of Day
+   * X axis - Sum of usage kWh
+   * Y axis - Sum of CO2 emissions
+   * Legend - Load Type
+- Treemap:
+    * Name - Energy usage day of week
+    * Category - Day of week
+    * Values- Sum of NSM,Sum of Usage kWh
+ - Navigator Creation:
     * Insert,Buttons,Navigator,Page navigator,Arrow
+## Dashboard Visuals
+
