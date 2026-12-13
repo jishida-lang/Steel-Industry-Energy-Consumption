@@ -65,12 +65,19 @@ The Steel Industry Energy Consumption dataset (35040 records and 11 variables) w
 - Home,Transform data
 - Created  new conditional columns to assign a numeric sort order based on "Day of Week" Named "Day by Number"(Monday = 1, Tuesday = 2, ..., Sunday = 7), ensuring that charts display days in proper chronological order rather than alphabetically.
 - Created new conditional columns to assign numeric sort order based on "Consumption Intensity" Named "Indensity Number"(Low=1,Medium=2,High=3),ensuring that charts display load type in proper chronological order rather than alphabetically.
-- Created a new column named Hour of Day by separating the combined date and time values into two distinct columns for easier hourly analysis.
-
-Dashboard Overview
+- Created a new column named "Hour of Day" by separating the combined date and time values into two distinct columns for easier hourly analysis.
+##### Dax measures Calculations:
+* Home,New Table named "Measure Table",New Measure. Formulas :
+- ` CO2 Per kWh = DIVIDE([Total CO2 Emissions],[Total Usage kWh])`
+- ` CO2 Target = CALCULATE([Total CO2 Emissions],PREVIOUSMONTH(Steel_industry_data[Date].[Date]))`
+- `High Intensity % = DIVIDE(CALCULATE(COUNTROWS(Steel_industry_data),Steel_industry_data[Conumption intensity]="High"),COUNTROWS(Steel_industry_data),0)`
+- `Total CO2 Emissions = SUM(Steel_industry_data[CO2 emissions])`
+- `Total Energy kWh = SUM(Steel_industry_data[Usage kWh])`
+- `Total Usage kWh = SUM(Steel_industry_data[Usage kWh])`
+#### Dashboard Overview
             Three dashboard models are created in Microsoft Power BI based on the steel industry energy consumption dataset. In this dashboard build, custom DAX measures, KPI cards, summary cards, charts, data visualizations and page navigation were created.
             
-##### Dax measures  
+
 #### Dashboard 1: Executive Energy and Emissions Overview 
 - Purpose:Give a fast top level summaery of total energy consumption, carbons emission,load share and weelky patterns.
 - 
