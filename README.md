@@ -81,8 +81,8 @@ Three dashboard models are created in Microsoft Power BI based on the steel indu
 #### Dashboard 1: Executive Energy and Emissions Overview 
 Purpose:Give a fast top level summaery of total energy consumption, carbons emission,load share and weelky patterns.
 - Summary card creation:
-   * `Total Energy kWh = 959.64k`
-   * `Maximum of Usage kWh =157.18`
+   * Total Energy kWh = 959.64k
+   * Maximum of Usage kWh =157.18
 - KPI Cards Creation:
    * Name-Total Energy kWh CO2 Target by Hours of day
    * Value -Sum of Total Energy kWh
