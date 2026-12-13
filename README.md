@@ -69,7 +69,7 @@ The Steel Industry Energy Consumption dataset (35040 records and 11 variables) w
 - Created a new column named "Hour of Day" by separating the combined date and time values into two distinct columns for easier hourly analysis.
 ##### 2.Dax measures Calculations:
 * Home,New Table named "Measure Table",New Measure.
-* Formulas :
+  Formulas :-
 - ` CO2 Per kWh = DIVIDE([Total CO2 Emissions],[Total Usage kWh])`
 - ` CO2 Target = CALCULATE([Total CO2 Emissions],PREVIOUSMONTH(Steel_industry_data[Date].[Date]))`
 - `High Intensity % = DIVIDE(CALCULATE(COUNTROWS(Steel_industry_data),Steel_industry_data[Conumption intensity]="High"),COUNTROWS(Steel_industry_data),0)`
@@ -79,7 +79,7 @@ The Steel Industry Energy Consumption dataset (35040 records and 11 variables) w
 #### 3.Dashboard Overview 
 Three dashboard models are created in Microsoft Power BI based on the steel industry energy consumption dataset. In this dashboard build, custom DAX measures, KPI cards, summary cards, charts, data visualizations and page navigation were created.            
 #### Dashboard 1: Executive Energy and Emissions Overview 
-- Purpose:Give a fast top level summaery of total energy consumption, carbons emission,load share and weelky patterns.
+Purpose:Give a fast top level summaery of total energy consumption, carbons emission,load share and weelky patterns.
 - Summary card creation:
    * `Total Energy kWh = 959.64k`
    * `Maximum of Usage kWh =157.18`
@@ -92,11 +92,11 @@ Three dashboard models are created in Microsoft Power BI based on the steel indu
    * Name - Monthly Analysis
    * Field - Date,Month
 - Chart Creation:
-  > Clusterd Column chart
+  1. Clusterd Column chart
     * Name - Total Energy Consumption
     * X-axis - Day of week
     * Y-axis - Sum of Usage kWh
-  > Donut chart
+  2. Donut chart
     * Legend - Load type
     * Values - Sum of Usage kWh
 - Funnel
@@ -109,39 +109,63 @@ Three dashboard models are created in Microsoft Power BI based on the steel indu
 - Navigator Creation
     * Insert,Buttons,Navigator,Page navigator,Arrow
 #### Dashboard 2:Shift & Time-of-Day Operational Load
-- Purpose:Pinpoint peak operating hours,shift-level demand(Night,Morning,Afternoon,Evening),and high intensity intervals.
+Purpose:Pinpoint peak operating hours,shift-level demand(Night,Morning,Afternoon,Evening),and high intensity intervals.
 - Summary card creation:
-  Card 1.
+  1.Card
     * Sum of intensity number - 58k
-  Card 2.
+  2.Card
     * High intensity% - 0.26
 - KPI Cards Creation:
-  Card 1.
+  1.Card
     * Name -Total Usage kWh by Week status
     * Value - Sum of Usage kWh
     * Trend axis - Week status
-  Card 2.
+  2.Card
     * Name - Total Usage kWh by Hours Day
     * Value - Sum of Usage kWh
     * Trend axis - Hours of day
 - Slicer Creation:
-  Slicer 1.
+  1.Slicer
     * Name - Consumption Intensity
     * Field - Consumption Intensity
-  Slicer 2.
+  2.Slicer
     * Name - Time of Day
     * Field - Time of Day
 - Chart Creation:
-   > Area Chart
+   1. Area Chart
     * Name - Seasonal shift energy demand
     * X-axis - Date,Month,Year
+    * Y-axis - Sum of Usage kWh
+   2. Line Chart
+    * Name - Average energy Usage
+    * X-axis - Date,Year,Day
     * Y-axis - Sum of Usage kWh
 - Matrix Creation:
     * Name - Shift and Time day
     * Rows - Time of day
     * Columns - Day of week
     * Values - Average of usage kWh
-
 - Navigator Creation
     * Insert,Buttons,Navigator,Page navigator,Arrow
-Dashboard 
+#### Dashboard 3:Power Quality & Emissions Efficiency
+Purpose:Examine reactive power balance(Lagging vs.Leading),power factor behaviour,and how Usage kWh scales into CO2 emissions.
+ - Summary card creation:
+   1.Card
+    * Name - Average Leading Reactive Power kVarh
+    * Value - Average Leading Reactive Power kVarh
+   2.Card
+    * Name - Average Lagging Reactive Power kVarh
+    * Value - Average Leading Reactive Power kVarh
+- Slicer Creation:
+    * Name - Load Type
+    * Field -load Type
+- Chart Creation:
+  1.Line and clustered column chart
+   * Name - Power Quality
+   * X-axis - Hours of Day
+   * Column y-axis - Average Leading Reactive Power kVarh, Average Leading Reactive Power kVarh
+   * Line y-axis - Average of Lagging Power Factor
+  2.
+    
+    - Navigator Creation
+    * Insert,Buttons,Navigator,Page navigator,Arrow
