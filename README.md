@@ -63,7 +63,9 @@ The Steel Industry Energy Consumption dataset (35040 records and 11 variables) w
 # III.Data Visualization using Power BI 
 - Home,Get Data,Excel work book,Browse "Steel Industry Energy Consumption Data".
 - Home,Transform data
-- Created two new Conditional column for Number formation correction on the basis of 
+- Created  new conditional columns to assign a numeric sort order based on "Day of Week" Named "Day by Number"(Monday = 1, Tuesday = 2, ..., Sunday = 7), ensuring that charts display days in proper chronological order rather than alphabetically.
+- Created new conditional columns to assign numeric sort order based on "Consumption Intensity" Named "Indensity Number"(Low=1,Medium=2,High=3),ensuring that charts display load type in proper chronological order rather than alphabetically.
+- Created a new column named Hour of Day by separating the combined date and time values into two distinct columns for easier hourly analysis.
 
 Dashboard Overview
             Three dashboard models are created in Microsoft Power BI based on the steel industry energy consumption dataset. In this dashboard build, custom DAX measures, KPI cards, summary cards, charts, data visualizations and page navigation were created.
