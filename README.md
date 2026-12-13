@@ -182,4 +182,6 @@ Purpose:Examine reactive power balance(Lagging vs.Leading),power factor behaviou
  - Navigator Creation:
     * Insert,Buttons,Navigator,Page navigator,Arrow
 ## Dashboard Visuals
+![Overview](images/Overview.png)
+![Shift &Time Analysis](images/Shift &Time Analysis.png)
 
