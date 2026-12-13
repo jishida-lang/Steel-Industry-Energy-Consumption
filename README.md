@@ -60,7 +60,15 @@ Table 2
 ### 6. Conclusion 
 The Steel Industry Energy Consumption dataset (35040 records and 11 variables) was cleaned and prepared in Microsoft Excel for analysis. After checking for missing values, duplicate entries, and inconsistent formatting, the dataset was verified to be complete and reliable with zero missing data.After preprocessing, the dataset is now complete with 35040 records and 14 variables.The cleaned dataset is now well-structured and ready for summarization, trend analysis, and visualisation.
 
+# III.Data Visualization using Power BI 
+- Home,Get Data,Excel work book,Browse "Steel Industry Energy Consumption Data".
+- Home,Transform data
+- Created two new Conditional column for Number formation correction on the basis of 
 
-
-
-
+Dashboard Overview
+            Three dashboard models are created in Microsoft Power BI based on the steel industry energy consumption dataset. In this dashboard build, custom DAX measures, KPI cards, summary cards, charts, data visualizations and page navigation were created.
+            
+##### Dax measures  
+#### Dashboard 1: Executive Energy and Emissions Overview 
+- Purpose:Give a fast top level summaery of total energy consumption, carbons emission,load share and weelky patterns.
+- 
