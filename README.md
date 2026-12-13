@@ -185,4 +185,6 @@ Purpose:Examine reactive power balance(Lagging vs.Leading),power factor behaviou
 ![Overview](images/Overview.png)
 ![Shift](images/Shift.png)
 ![Emission Analysis](images/Emission%20Analysis.png)
+# Conclusion
+In this project, I took raw 15-minute interval energy consumption data from a steel plant, cleaned it in Excel, and worked new features like Consumption Intensity, Shift classifications from NSM, and chronological Day of Week sorting so the visuals would tell a clear story. Then, I built a three-page Power BI Dashboards covering Overview, Shift Analysis, and Emission Analysis. The main takeaway was that energy demand and emissions peak heavily during weekday morning and afternoon shifts under Maximum Load, while monitoring lagging reactive power and power factor helps identify where the plant can improve electrical efficiency and reduce peak energy costs.
 
