@@ -69,7 +69,7 @@ The Steel Industry Energy Consumption dataset (35040 records and 11 variables) w
 - Created a new column named "Hour of Day" by separating the combined date and time values into two distinct columns for easier hourly analysis.
 ##### 2.Dax measures Calculations:
 * Home,New Table named "Measure Table",New Measure.
-  Formulas :-
+  > Formulas :-
 - ` CO2 Per kWh = DIVIDE([Total CO2 Emissions],[Total Usage kWh])`
 - ` CO2 Target = CALCULATE([Total CO2 Emissions],PREVIOUSMONTH(Steel_industry_data[Date].[Date]))`
 - `High Intensity % = DIVIDE(CALCULATE(COUNTROWS(Steel_industry_data),Steel_industry_data[Conumption intensity]="High"),COUNTROWS(Steel_industry_data),0)`
@@ -111,24 +111,24 @@ Purpose:Give a fast top level summaery of total energy consumption, carbons emis
 #### Dashboard 2:Shift & Time-of-Day Operational Load
 Purpose:Pinpoint peak operating hours,shift-level demand(Night,Morning,Afternoon,Evening),and high intensity intervals.
 - Summary card creation:
-  1.Card
+  1. Card
     * Sum of intensity number - 58k
-  2.Card
+  2. Card
     * High intensity% - 0.26
 - KPI Cards Creation:
-  1.Card
+  1. Card
     * Name -Total Usage kWh by Week status
     * Value - Sum of Usage kWh
     * Trend axis - Week status
-  2.Card
+  2. Card
     * Name - Total Usage kWh by Hours Day
     * Value - Sum of Usage kWh
     * Trend axis - Hours of day
 - Slicer Creation:
-  1.Slicer
+  1. Slicer
     * Name - Consumption Intensity
     * Field - Consumption Intensity
-  2.Slicer
+  2. Slicer
     * Name - Time of Day
     * Field - Time of Day
 - Chart Creation:
@@ -150,26 +150,26 @@ Purpose:Pinpoint peak operating hours,shift-level demand(Night,Morning,Afternoon
 #### Dashboard 3:Power Quality & Emissions Efficiency
 Purpose:Examine reactive power balance(Lagging vs.Leading),power factor behaviour,and how Usage kWh scales into CO2 emissions.
  - Summary card creation:
-   1.Card
+   1. Card
     * Name - Average Leading Reactive Power kVarh
     * Value - Average Leading Reactive Power kVarh
-   2.Card
+   2. Card
     * Name - Average Lagging Reactive Power kVarh
     * Value - Average Leading Reactive Power kVarh
 - Slicer Creation:
     * Name - Load Type
     * Field -load Type
 - Chart Creation:
-  1.Line and clustered column chart
+  1. Line and clustered column chart
    * Name - Power Quality
    * X-axis - Hours of Day
    * Column y-axis - Average Leading Reactive Power kVarh, Average Leading Reactive Power kVarh
    * Line y-axis - Average of Lagging Power Factor
-  2.Ribbon Chart
+  2. Ribbon Chart
    * Name - Load Mix
    * X-axis - Load Type
    * Y-axis - Count of time day
-  3.Scatter chart
+  3. Scatter chart
    * Name - Emission Intensity
    * Values - Hours of Day
    * X axis - Sum of usage kWh
