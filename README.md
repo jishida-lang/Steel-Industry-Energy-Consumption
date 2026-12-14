@@ -28,9 +28,9 @@ Data preprocessing in Excel involves cleaning, transforming, and structuring raw
 Medium_Load, Maximum_Load), Find and replace _ with a space (Light 
 Load, Medium Load, Maximum Load).
 - Verify Power Factor Units: Lagging_Current_Power_Factor and Leading_Current_Power_Factor are stored as whole numbers out of 100, divide the column by 100 first before applying percentage formatting.
-- Formula :-
-           1.`Lagging Power Factor=H2/100`
-           2.`Leading Power Factor=I2/100`
+- Formula :- 
+           1. `Lagging Power Factor=H2/100`
+           2. `Leading Power Factor=I2/100`
 ### 4. Classifications
 Table 1
   
